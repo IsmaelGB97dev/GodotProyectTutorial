@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cwrrp71axtntp"]
+
+[ext_resource type="Script" uid="uid://bdyx2rloqhqnn" path="res://scenes/player/player.gd" id="1_lvxji"]
+[ext_resource type="Texture2D" uid="uid://q0cghfj8gn7n" path="res://Flappy Bird Assets/Assets/Sprites/Planes/planeRed1.png" id="2_p47bc"]
+[ext_resource type="Texture2D" uid="uid://wcfvmyu4tg8j" path="res://Flappy Bird Assets/Assets/Sprites/Planes/planeRed2.png" id="3_75vfm"]
+[ext_resource type="Texture2D" uid="uid://l1m1yptx56t" path="res://Flappy Bird Assets/Assets/Sprites/Planes/planeRed3.png" id="4_0owmy"]
+[ext_resource type="AudioStream" uid="uid://dwmtu5w1krorr" path="res://Flappy Bird Assets/Assets/Audio/sfx_wing.wav" id="5_p47bc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qek5x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_p47bc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_75vfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0owmy")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 80.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_p47bc")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5gtgg"]
+radius = 38.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1689850999]
+script = ExtResource("1_lvxji")
+
+[node name="Anim_sprite" type="AnimatedSprite2D" parent="." unique_id=1476664624]
+sprite_frames = SubResource("SpriteFrames_qek5x")
+animation = &"fly"
+autoplay = "idle"
+frame_progress = 0.052213497
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1160002833]
+shape = SubResource("CircleShape2D_5gtgg")
+
+[node name="JumpAudio" type="AudioStreamPlayer2D" parent="." unique_id=1319793158]
+stream = ExtResource("5_p47bc")
+bus = &"SFX"

@@ -1,0 +1,66 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1775414819
+default_bus_layout.tres::AudioBusLayout::686021469141670963::1775408807::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1775408670::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::1295503831905998123::1775338701::1775338710::1::::<><><>0<>0<>1cba3acc3cbdd7efe0a44b9ea20fca11<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+label_32_yellow.tres::LabelSettings::8823165282429784558::1775406826::0::1::::<><><>0<>0<><>::uid://due6jbyye53ld::::res://Flappy Bird Assets/Assets/Fonts/font_score.ttf
+label_75.tres::LabelSettings::2668385594054164175::1775403927::0::1::::<><><>0<>0<><>::uid://due6jbyye53ld::::res://Flappy Bird Assets/Assets/Fonts/font_score.ttf
+::res://Flappy Bird Assets/::1775339493
+::res://Flappy Bird Assets/Assets/::1775339493
+::res://Flappy Bird Assets/Assets/Audio/::1775339520
+sfx_die.wav::AudioStreamWAV::8098314499044266297::1775339493::1775339519::1::::<><><>0<>0<>acf608a72885719d01a327530e2505f7<>res://.godot/imported/sfx_die.wav-dfbe04af19806c4f43b2cdb9b66e4f40.sample::
+sfx_hit.wav::AudioStreamWAV::110847976927422350::1775339493::1775339519::1::::<><><>0<>0<>ea41532009d97ecbe2b1a79019520c97<>res://.godot/imported/sfx_hit.wav-50126c6771365eee3df112ee9d534e9f.sample::
+sfx_point.wav::AudioStreamWAV::6957017789152428367::1775339493::1775339519::1::::<><><>0<>0<>06a2ce43b9b4f57bfae2305acd6627d9<>res://.godot/imported/sfx_point.wav-cc60ed74119d1e3559251a7c06471e49.sample::
+sfx_wing.wav::AudioStreamWAV::8729380093786964467::1775339493::1775339519::1::::<><><>0<>0<>a097ad3a1d1c34e6e7d81c671e22f1ae<>res://.godot/imported/sfx_wing.wav-c668d2f16edd2ee5a61900d21e5aef49.sample::
+::res://Flappy Bird Assets/Assets/Fonts/::1775339519
+font_score.ttf::FontFile::8573194824472757913::1775339493::1775339519::1::::<><><>0<>0<>130f1a21d56f472bc03f2f2905291767<>res://.godot/imported/font_score.ttf-ff54c322f76e81fdfd1e23ff00ce5dcd.fontdata::
+::res://Flappy Bird Assets/Assets/Sprites/::1775339519
+background.png::CompressedTexture2D::8581065987473982877::1775339493::1775339519::1::::<><><>0<>0<>e7e87b84e2d3e60c75c0d3730c3954e0<>res://.godot/imported/background.png-b49fe6feb673cb6b2d1950737d2bca22.ctex::
+groundSnow.png::CompressedTexture2D::6266352545120719428::1775339493::1775339519::1::::<><><>0<>0<>d913372c5a64aafb13e5117c2d288b6f<>res://.godot/imported/groundSnow.png-1bc4d22f746d966f922744d2a9bd0774.ctex::
+rockSnow.png::CompressedTexture2D::8503706290478154811::1775339493::1775339519::1::::<><><>0<>0<>04f739d4f35a25c2e10c64b01e742068<>res://.godot/imported/rockSnow.png-d42de6020deb20e952b4e3ba423df830.ctex::
+rockSnowDown.png::CompressedTexture2D::5904677484245711163::1775339493::1775339519::1::::<><><>0<>0<>853b0dcf0ca9c1b6c818684c0d82f23d<>res://.godot/imported/rockSnowDown.png-29a5dcbd782723e6f0133ec0dcd6b15d.ctex::
+::res://Flappy Bird Assets/Assets/Sprites/Planes/::1775339519
+planeBlue1.png::CompressedTexture2D::3888404688207742160::1775339493::1775339519::1::::<><><>0<>0<>128b3ff2722be6ca311dbffcc45fb603<>res://.godot/imported/planeBlue1.png-86e4461d0304680d31213e30f9804da6.ctex::
+planeBlue2.png::CompressedTexture2D::3390086248305320794::1775339493::1775339519::1::::<><><>0<>0<>9fc0217d29c6112acb537889abc999c2<>res://.godot/imported/planeBlue2.png-a96e0a608d817651ddfd537afe37faa8.ctex::
+planeBlue3.png::CompressedTexture2D::1824826775277014594::1775339493::1775339519::1::::<><><>0<>0<>08b8fa073bf8e5cce8ef62a5c4ad6e7d<>res://.godot/imported/planeBlue3.png-1154474317c0cbe7a34104bf411c570b.ctex::
+planeGreen1.png::CompressedTexture2D::8595780159806134923::1775339493::1775339519::1::::<><><>0<>0<>003c9bdc1188267b5e21a6f46c397f10<>res://.godot/imported/planeGreen1.png-515e70d85310884cb3ad4d9a1912da24.ctex::
+planeGreen2.png::CompressedTexture2D::8947130067326431268::1775339493::1775339519::1::::<><><>0<>0<>9617bb9f95f62d04a74660eadd5455e3<>res://.godot/imported/planeGreen2.png-61b4af190c666fa2c032c2d0216c4120.ctex::
+planeGreen3.png::CompressedTexture2D::2309611944680676031::1775339493::1775339519::1::::<><><>0<>0<>37d1a54f9bebdc44cb6336455817d154<>res://.godot/imported/planeGreen3.png-a6f714dc15d452b1439ff7d558bf221b.ctex::
+planeRed1.png::CompressedTexture2D::1174763466649717793::1775339493::1775339519::1::::<><><>0<>0<>3cda9092e1b6702deb88c15443d7dbbb<>res://.godot/imported/planeRed1.png-1a30d99638b2ea3ca86c10ba5c5629bb.ctex::
+planeRed2.png::CompressedTexture2D::1548625070484391915::1775339493::1775339519::1::::<><><>0<>0<>b9e67439ece71878f1baea45dc782510<>res://.godot/imported/planeRed2.png-b808884a1ee36e027e2e99a8d9022d44.ctex::
+planeRed3.png::CompressedTexture2D::24309630023715569::1775339493::1775339519::1::::<><><>0<>0<>40959b74d81a9745c4052a9d090abcf9<>res://.godot/imported/planeRed3.png-b2906e86f892fa19d0f3a24cbb36e25d.ctex::
+planeYellow1.png::CompressedTexture2D::5233389475783435156::1775339493::1775339519::1::::<><><>0<>0<>4bdccf08bbc69abcdbed10d84afda6ea<>res://.godot/imported/planeYellow1.png-c605ac5cb4438097e43b03179fac8dad.ctex::
+planeYellow2.png::CompressedTexture2D::4870415005268844295::1775339493::1775339519::1::::<><><>0<>0<>055674939d7b973ac5d3f0ea52726dfb<>res://.godot/imported/planeYellow2.png-bb07929da322cecf4391a0a26052c074.ctex::
+planeYellow3.png::CompressedTexture2D::7044369555560883639::1775339493::1775339519::1::::<><><>0<>0<>74794dfaa211c500e28208a630ebb2f9<>res://.godot/imported/planeYellow3.png-5b94f18298321a14959eca86a2141f3c.ctex::
+::res://Flappy Bird Assets/Assets/Sprites/UI/::1775339519
+buttonLarge.png::CompressedTexture2D::8610526871394058934::1775339493::1775339519::1::::<><><>0<>0<>33ea1261aa7f2cb97c8cce31f769941d<>res://.godot/imported/buttonLarge.png-e6700bf5b8d135a825b3d317905c858b.ctex::
+buttonSmall.png::CompressedTexture2D::5403084614119950373::1775339493::1775339519::1::::<><><>0<>0<>77880cfced7b35dfdc53e94931cb62e2<>res://.godot/imported/buttonSmall.png-f6b5ee28973661bb9b85a91f351ae817.ctex::
+medalBronze.png::CompressedTexture2D::4282144971947690111::1775339493::1775339519::1::::<><><>0<>0<>b6a63d6266a6d2ba6f38555abd0b4b11<>res://.godot/imported/medalBronze.png-5555741c83e2659cfa4e237c12d27c57.ctex::
+medalGold.png::CompressedTexture2D::6913571538278786237::1775339493::1775339519::1::::<><><>0<>0<>54a2975ef88a0d995f16da3e5577b504<>res://.godot/imported/medalGold.png-dbb5cd42513ae57ab36f81594d937ce3.ctex::
+medalSilver.png::CompressedTexture2D::2734068781864247678::1775339494::1775339519::1::::<><><>0<>0<>2a5626650bbbfbcb73ca2aec4e5dfb54<>res://.godot/imported/medalSilver.png-cfeb6e94b3e1fbef5e0b107dca91eb8c.ctex::
+tap.png::CompressedTexture2D::1576984165096664278::1775339494::1775339519::1::::<><><>0<>0<>8e1c7bb94926353c696587ce5f0c453b<>res://.godot/imported/tap.png-6add3749c26c12f9574c11f7954ee09b.ctex::
+tapLeft.png::CompressedTexture2D::706237743379524708::1775339494::1775339519::1::::<><><>0<>0<>ed5bc3445d2c7e88bc8f5eafe55df9e5<>res://.godot/imported/tapLeft.png-e789ac4f7d1168efedd3dd99fbe37df1.ctex::
+tapRight.png::CompressedTexture2D::342987294096976014::1775339494::1775339519::1::::<><><>0<>0<>f3877ebf4d6475358c825b1ff2b18912<>res://.godot/imported/tapRight.png-8876dac5ee820782457ca3d33dc22b2d.ctex::
+tapTick.png::CompressedTexture2D::6864859009277166699::1775339494::1775339519::1::::<><><>0<>0<>3974d679210659f6d591d938bd98d43a<>res://.godot/imported/tapTick.png-3aebd6800eb5f67ae3587e6b4ac375de.ctex::
+textGameOver.png::CompressedTexture2D::618944589921854803::1775339494::1775339519::1::::<><><>0<>0<>abacffffab3921f8ce6f1a232d0b525b<>res://.godot/imported/textGameOver.png-400161d9f59bb6754dbf57ae2a51e182.ctex::
+textGetReady.png::CompressedTexture2D::7655046250166005230::1775339494::1775339519::1::::<><><>0<>0<>c7285777a7fc5db3e760255da49130b0<>res://.godot/imported/textGetReady.png-6717e5f348d8ef57b3a46b61aa4848ed.ctex::
+UIbg.png::CompressedTexture2D::3702752671040061402::1775339494::1775339519::1::::<><><>0<>0<>59f1489b5b67fa16544ed785682e49b2<>res://.godot/imported/UIbg.png-c5752ec75fcae0226f83c6a7fc5c5ba9.ctex::
+::res://scenes/::1775403718
+::res://scenes/extra/::1775409375
+spawner.gd::GDScript::259067110651902422::1775409375::0::1::::Spawner<>Node<><>0<>0<><>::
+spawner.tscn::PackedScene::7324829493232150724::1775406106::0::1::::<><><>0<>0<><>::uid://dxq2d4pr3f23::::res://scenes/extra/spawner.gd
+::res://scenes/game_ui/::1775408030
+GameUI.gd::GDScript::7571183921739062520::1775408003::0::1::::GameIU<>CanvasLayer<><>0<>0<><>::
+GameUI.tscn::PackedScene::2101148559996522583::1775408030::0::1::::<><><>0<>0<><>::uid://df4sj70e3lo0w::::res://scenes/game_ui/GameUI.gd<>uid://beat6ksgrag0v::::res://label_75.tres<>uid://dhcfq1juug1ru::::res://Flappy Bird Assets/Assets/Sprites/UI/textGetReady.png<>uid://c42nhwabeqalv::::res://Flappy Bird Assets/Assets/Sprites/UI/tapTick.png<>uid://i226rtrqfqpn::::res://Flappy Bird Assets/Assets/Sprites/UI/textGameOver.png<>uid://bs0v2bu31y61k::::res://Flappy Bird Assets/Assets/Sprites/UI/UIbg.png<>uid://due6jbyye53ld::::res://Flappy Bird Assets/Assets/Fonts/font_score.ttf<>uid://dxyaijbvnpbb7::::res://label_32_yellow.tres<>uid://b2akkjgeahful::::res://Flappy Bird Assets/Assets/Sprites/UI/medalBronze.png<>uid://duxaechd3165o::::res://Flappy Bird Assets/Assets/Sprites/UI/buttonLarge.png
+::res://scenes/ground/::1775409915
+ground.gd::GDScript::4905160780346084583::1775409393::0::1::::Ground<>Node2D<><>0<>0<><>::
+ground.tscn::PackedScene::4747602384463088160::1775409915::0::1::::<><><>0<>0<><>::uid://cvjp578yskg1i::::res://Flappy Bird Assets/Assets/Sprites/groundSnow.png<>uid://cb5djtkecm1lj::::res://scenes/ground/ground.gd<>uid://dnm5b6pojwpjl::::res://Flappy Bird Assets/Assets/Audio/sfx_die.wav
+::res://scenes/main/::1775408550
+main.gd::GDScript::223834910005139480::1775408421::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::8227941557237356292::1775408550::0::1::::<><><>0<>0<><>::uid://duiy5x8u0hr7r::::res://Flappy Bird Assets/Assets/Sprites/background.png<>uid://dgor7w6wtuwe::::res://scenes/main/main.gd<>uid://cwrrp71axtntp::::res://scenes/player/player.tscn<>uid://dcmg4vsxe1i25::::res://scenes/extra/spawner.tscn<>uid://b8v1k2gqb3b2w::::res://scenes/ground/ground.tscn<>uid://462uy6vxsjcp::::res://scenes/game_ui/GameUI.tscn
+::res://scenes/obstacle/::1775409117
+obstacle.gd::GDScript::1750120159362088839::1775409051::0::1::::Obstacle<>Node2D<><>0<>0<><>::
+obstacle.tscn::PackedScene::4709965143248831979::1775409117::0::1::::<><><>0<>0<><>::uid://cqejf74ebsjqx::::res://Flappy Bird Assets/Assets/Sprites/rockSnowDown.png<>uid://y61hufyrac6r::::res://scenes/obstacle/obstacle.gd<>uid://dtfi2ha7ihubr::::res://Flappy Bird Assets/Assets/Sprites/rockSnow.png<>uid://btxwdnahv1gc::::res://Flappy Bird Assets/Assets/Audio/sfx_hit.wav<>uid://c6ebci6361y4v::::res://Flappy Bird Assets/Assets/Audio/sfx_point.wav
+::res://scenes/player/::1775409656
+player.gd::GDScript::2647977898521266111::1775409656::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::6353151045971151697::1775409656::0::1::::<><><>0<>0<><>::uid://bdyx2rloqhqnn::::res://scenes/player/player.gd<>uid://q0cghfj8gn7n::::res://Flappy Bird Assets/Assets/Sprites/Planes/planeRed1.png<>uid://wcfvmyu4tg8j::::res://Flappy Bird Assets/Assets/Sprites/Planes/planeRed2.png<>uid://l1m1yptx56t::::res://Flappy Bird Assets/Assets/Sprites/Planes/planeRed3.png<>uid://dwmtu5w1krorr::::res://Flappy Bird Assets/Assets/Audio/sfx_wing.wav

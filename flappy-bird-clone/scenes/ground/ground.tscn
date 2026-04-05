@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b8v1k2gqb3b2w"]
+
+[ext_resource type="Texture2D" uid="uid://cvjp578yskg1i" path="res://Flappy Bird Assets/Assets/Sprites/groundSnow.png" id="1_au3k8"]
+[ext_resource type="Script" uid="uid://cb5djtkecm1lj" path="res://scenes/ground/ground.gd" id="1_rrkwn"]
+[ext_resource type="AudioStream" uid="uid://dnm5b6pojwpjl" path="res://Flappy Bird Assets/Assets/Audio/sfx_die.wav" id="3_xmv3o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rrkwn"]
+size = Vector2(808, 69)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_au3k8"]
+size = Vector2(808, 69)
+
+[node name="Ground" type="Node2D" unique_id=1165981078]
+z_index = 1
+script = ExtResource("1_rrkwn")
+
+[node name="Ground_1" type="Area2D" parent="." unique_id=1032458733]
+physics_interpolation_mode = 2
+position = Vector2(404, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground_1" unique_id=52633317]
+unique_name_in_owner = true
+texture = ExtResource("1_au3k8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground_1" unique_id=155422256]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_rrkwn")
+
+[node name="Ground_2" type="Area2D" parent="." unique_id=461292168]
+physics_interpolation_mode = 2
+position = Vector2(1212, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground_2" unique_id=171155324]
+texture = ExtResource("1_au3k8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground_2" unique_id=890952738]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_au3k8")
+debug_color = Color(0.87368363, 0.31846496, 0.36784348, 0.41960785)
+
+[node name="GameOverSound" type="AudioStreamPlayer2D" parent="." unique_id=1345494677]
+stream = ExtResource("3_xmv3o")
+bus = &"SFX"
+
+[connection signal="body_entered" from="Ground_1" to="." method="_on_ground_body_entered"]
+[connection signal="body_entered" from="Ground_2" to="." method="_on_ground_body_entered"]

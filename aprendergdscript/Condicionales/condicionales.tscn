@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cnq6vobsd71vf"]
+
+[ext_resource type="Script" uid="uid://bsi6uaum22h75" path="res://Condicionales/introduccion_if.gd" id="1_w6bin"]
+[ext_resource type="Script" uid="uid://dukqxjhtnvn8l" path="res://Condicionales/ciclos.gd" id="2_y2b74"]
+
+[node name="Condicionales" type="Node2D" unique_id=2051369047]
+
+[node name="IntroduccionIF" type="Node2D" parent="." unique_id=470532929]
+script = ExtResource("1_w6bin")
+vehiculo = "avion"
+
+[node name="Ciclos" type="Node2D" parent="." unique_id=1295328264]
+script = ExtResource("2_y2b74")
+nombre = "Ismael"

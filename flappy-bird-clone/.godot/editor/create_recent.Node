@@ -1,0 +1,14 @@
+AudioStreamPlayer2D
+Label
+MarginContainer
+VBoxContainer
+TextureRect
+HBoxContainer
+TextureButton
+Control
+Node
+Node2D
+AnimationPlayer
+CanvasLayer
+CollisionShape2D
+Area2D

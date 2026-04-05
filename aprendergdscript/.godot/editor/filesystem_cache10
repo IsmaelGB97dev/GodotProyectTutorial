@@ -1,0 +1,15 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1775332774
+icon.svg::CompressedTexture2D::7458907308442960150::1775251020::1775251039::1::::<><><>0<>0<>ba7d9610dacc9f91d25d27a8f9dc039f<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://Aprender2D/::1775332751
+aprender_2d.gd::GDScript::1807552080983893571::1775332751::0::1::::<>Node2D<><>0<>0<><>::
+aprender_2d.tscn::PackedScene::7501186920062903976::1775332551::0::1::::<><><>0<>0<><>::uid://00uebg45s86r::::res://Aprender2D/aprender_2d.gd<>uid://cs8q6kr8dpuq2::::res://Aprender2D/aprender_string.gd<>uid://xgfbnty4p2b4::::res://Aprender2D/aprender_booleano.gd
+aprender_booleano.gd::GDScript::1627035754241501235::1775317983::0::1::::<>Node2D<><>0<>0<><>::
+aprender_string.gd::GDScript::6105392403249240595::1775257815::0::1::::<>Node2D<><>0<>0<><>::
+::res://Arreglos/::1775265118
+arreglos.tscn::PackedScene::7639183617174579685::1775265118::0::1::::<><><>0<>0<><>::uid://10uyeb64h2is::::res://Arreglos/trabajar_con_arreglos.gd
+trabajar_con_arreglos.gd::GDScript::1877776790435146678::1775265116::0::1::::<>Node2D<><>0<>0<><>::
+::res://Condicionales/::1775318046
+ciclos.gd::GDScript::8584695730929893817::1775264641::0::1::::<>Node2D<><>0<>0<><>::
+condicionales.tscn::PackedScene::5720246844888184295::1775318046::0::1::::<><><>0<>0<><>::uid://bsi6uaum22h75::::res://Condicionales/introduccion_if.gd<>uid://dukqxjhtnvn8l::::res://Condicionales/ciclos.gd
+introduccion_if.gd::GDScript::3668252865342485378::1775262655::0::1::::<>Node2D<><>0<>0<><>::

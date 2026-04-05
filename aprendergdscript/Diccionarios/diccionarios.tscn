@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bijqtusbe5ywp"]
+
+[ext_resource type="Script" uid="uid://bbapgdfin1j3b" path="res://Diccionarios/trabajar_diccionarios.gd" id="1_kvd3e"]
+
+[node name="Diccionarios" type="Node2D" unique_id=35184261]
+
+[node name="TrabajarDiccionarios" type="Node2D" parent="." unique_id=384606215]
+script = ExtResource("1_kvd3e")

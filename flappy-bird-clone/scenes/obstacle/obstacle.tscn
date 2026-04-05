@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b8dso5ckhe82b"]
+
+[ext_resource type="Texture2D" uid="uid://cqejf74ebsjqx" path="res://Flappy Bird Assets/Assets/Sprites/rockSnowDown.png" id="1_f7iuw"]
+[ext_resource type="Script" uid="uid://y61hufyrac6r" path="res://scenes/obstacle/obstacle.gd" id="1_osovj"]
+[ext_resource type="Texture2D" uid="uid://dtfi2ha7ihubr" path="res://Flappy Bird Assets/Assets/Sprites/rockSnow.png" id="2_1ys07"]
+[ext_resource type="AudioStream" uid="uid://btxwdnahv1gc" path="res://Flappy Bird Assets/Assets/Audio/sfx_hit.wav" id="4_8qciu"]
+[ext_resource type="AudioStream" uid="uid://c6ebci6361y4v" path="res://Flappy Bird Assets/Assets/Audio/sfx_point.wav" id="5_4wwja"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_osovj"]
+size = Vector2(20, 156)
+
+[node name="Obstacle" type="Node2D" unique_id=1724085484]
+position = Vector2(-2, -3)
+scale = Vector2(2, 2)
+script = ExtResource("1_osovj")
+
+[node name="TopArea" type="Area2D" parent="." unique_id=890033828]
+position = Vector2(-6.3, -166.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="TopArea" unique_id=621173117]
+texture = ExtResource("1_f7iuw")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TopArea" unique_id=1432923380]
+polygon = PackedVector2Array(-54, -117.5, 54, -118.5, 15, 119.5, 6, 118.5)
+
+[node name="BottomArea" type="Area2D" parent="." unique_id=763086368]
+position = Vector2(-9.5, 183.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomArea" unique_id=1208587082]
+texture = ExtResource("2_1ys07")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BottomArea" unique_id=1104118805]
+polygon = PackedVector2Array(7.2, -119.5, 17.2, -119.5, 53, 116.5, -55, 117.5)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=403474095]
+position = Vector2(52.999996, 30.5)
+rect = Rect2(-10, -51, 20, 74)
+
+[node name="ScoreArea" type="Area2D" parent="." unique_id=1857867244]
+position = Vector2(-6.3, 83.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreArea" unique_id=1146121311]
+position = Vector2(36.8, -71)
+shape = SubResource("RectangleShape2D_osovj")
+
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=586422774]
+stream = ExtResource("4_8qciu")
+bus = &"SFX"
+
+[node name="ScoreSound" type="AudioStreamPlayer2D" parent="." unique_id=577195164]
+stream = ExtResource("5_4wwja")
+bus = &"SFX"
+
+[connection signal="body_entered" from="TopArea" to="." method="_on_area_body_entered"]
+[connection signal="body_entered" from="BottomArea" to="." method="_on_area_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="body_entered" from="ScoreArea" to="." method="_on_score_area_body_entered"]
